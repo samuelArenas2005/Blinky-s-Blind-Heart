@@ -434,8 +434,8 @@
 }
 
 .vn-chapter-pill {
-  padding: clamp(0.44rem, 1.05vh, 0.65rem) clamp(0.95rem, 1.85vw, 1.3rem);
-  border-radius: 0.85rem;
+  padding: clamp(0.4rem, 0.95vh, 0.58rem) clamp(0.85rem, 1.65vw, 1.15rem);
+  border-radius: 0.25rem;
 }
 
 .vn-chapter-title {
@@ -447,17 +447,27 @@
   gap: clamp(0.22rem, 0.5vw, 0.45rem);
 }
 
-/* Botón hamburguesa compacto y menú vertical suave de íconos */
+/* Botón hamburguesa con el estilo original, ligeramente más grande (sin cambio de color en hover, amarillo al abrir/clic) */
 .vn-menu-toggle {
-  width: clamp(2.4rem, 4.6vh, 2.8rem);
-  height: clamp(2.4rem, 4.6vh, 2.8rem);
-  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+  width: clamp(2.9rem, 5.4vh, 3.35rem);
+  height: clamp(2.9rem, 5.4vh, 3.35rem);
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
 }
 
 .vn-menu-toggle:hover {
+  transform: scale(1.04);
+}
+
+.vn-menu-toggle:active,
+.vn-menu-toggle[aria-expanded="true"] {
   background-color: rgba(30, 39, 51, 0.92);
   border-color: rgba(251, 191, 36, 0.38);
   color: #FDE68A;
+}
+
+.vn-menu-toggle-icon {
+  width: clamp(1.3rem, 2.45vh, 1.52rem);
+  height: clamp(1.3rem, 2.45vh, 1.52rem);
 }
 
 .vn-toggle-icon {

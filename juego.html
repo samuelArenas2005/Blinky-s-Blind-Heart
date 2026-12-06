@@ -55,31 +55,31 @@
     <!-- ==================== CAPA 2: BARRA SUPERIOR HUD (COMPACTA Y RESPONSIVE) ==================== -->
     <header class="vn-hud-header relative z-10 w-full flex items-center justify-between gap-2 pointer-events-none"
       data-purpose="system-hud">
-      <!-- Indicador de Capítulo / Acto -->
+      <!-- Indicador de Capítulo / Acto (recuadro informativo sin bordes, no interactivo) -->
       <div id="chapter-indicator"
-        class="vn-chapter-pill pointer-events-auto flex items-center bg-[#0D131A]/75 backdrop-blur-md border border-white/10 shadow-[0_4px_14px_rgba(0,0,0,0.4)] max-w-[48vw] sm:max-w-none"
+        class="vn-chapter-pill pointer-events-none select-none flex items-center bg-[#0A0F16]/65 backdrop-blur-sm max-w-[52vw] sm:max-w-none"
         data-purpose="chapter-indicator">
         <span id="chapter-title"
-          class="vn-chapter-title font-title font-semibold tracking-wide text-stone-200 leading-tight whitespace-nowrap truncate">
+          class="vn-chapter-title font-title font-semibold tracking-wide text-stone-200/95 leading-tight whitespace-nowrap truncate">
           El Nido Roto
         </span>
       </div>
 
-      <!-- Menú Hamburguesa Compacto con Despliegue Vertical Centrado de Íconos -->
+      <!-- Menú Hamburguesa Claro y Reconocible con Despliegue Vertical Centrado de Íconos -->
       <div id="hud-menu-wrapper" class="relative pointer-events-auto" data-purpose="quick-menu">
         <button id="btn-hud-toggle" type="button" aria-label="Abrir menú" aria-expanded="false"
           aria-controls="hud-dropdown" title="Menú"
           class="vn-hud-btn vn-menu-toggle relative flex items-center justify-center rounded-xl bg-[#0D131A]/80 backdrop-blur-md border border-white/10 shadow-[0_4px_16px_rgba(0,0,0,0.45)] text-stone-200 cursor-pointer">
           <!-- Ícono hamburguesa perfectamente centrado -->
-          <svg class="vn-hud-icon vn-toggle-icon vn-toggle-icon--bars" viewBox="0 0 24 24" fill="none"
-            stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
-            <line x1="4" y1="7" x2="20" y2="7" />
-            <line x1="4" y1="12" x2="20" y2="12" />
-            <line x1="4" y1="17" x2="20" y2="17" />
+          <svg class="vn-toggle-icon vn-toggle-icon--bars vn-menu-toggle-icon" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2.25" stroke-linecap="round" aria-hidden="true">
+            <line x1="3.5" y1="6.5" x2="20.5" y2="6.5" />
+            <line x1="3.5" y1="12" x2="20.5" y2="12" />
+            <line x1="3.5" y1="17.5" x2="20.5" y2="17.5" />
           </svg>
           <!-- Ícono X perfectamente centrado -->
-          <svg class="vn-hud-icon vn-toggle-icon vn-toggle-icon--close" viewBox="0 0 24 24" fill="none"
-            stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <svg class="vn-toggle-icon vn-toggle-icon--close vn-menu-toggle-icon" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2.25" stroke-linecap="round" aria-hidden="true">
             <line x1="6" y1="6" x2="18" y2="18" />
             <line x1="18" y1="6" x2="6" y2="18" />
           </svg>

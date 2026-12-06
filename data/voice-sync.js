@@ -219,20 +219,44 @@ window.BLINKY_VOICE_SYNC = {
   },
   "S09": {
     "audio": "audio/voice/voz_s9.mp3",
-    "duration": 27.014,
+    "duration": 41.515,
     "startDelayMs": 200,
     "deferFrames": true,
     "segments": [
       {
         "start": 0,
-        "end": 27.014,
+        "end": 8.35,
         "charStart": 0,
-        "charEnd": 271
+        "charEnd": 81
+      },
+      {
+        "start": 9.5,
+        "end": 17.55,
+        "charStart": 81,
+        "charEnd": 161
+      },
+      {
+        "start": 18.7,
+        "end": 21.12,
+        "charStart": 161,
+        "charEnd": 184
+      },
+      {
+        "start": 22.45,
+        "end": 28.98,
+        "charStart": 184,
+        "charEnd": 255
+      },
+      {
+        "start": 30.3,
+        "end": 41.515,
+        "charStart": 255,
+        "charEnd": 366
       }
     ],
     "cues": [
       {
-        "at": 12.5,
+        "at": 18.75,
         "type": "frame",
         "src": "images/s9_2.png",
         "transition": "fade"

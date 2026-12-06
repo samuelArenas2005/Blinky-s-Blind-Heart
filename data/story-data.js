@@ -203,9 +203,9 @@ window.BLINKY_STORY = (function () {
         { src: 'images/s9.png', delay: 0, transition: 'cut' },
         { src: 'images/s9_2.png', delay: 2200, transition: 'fade' }
       ],
-      text: 'A pocos pasos, tus patitas chocan con un bulto peludo tendido en el asfalto. Te acercas emocionado frotando tu cabeza para buscar su calor protector… pero ese cuerpo no se mueve. No respira y está completamente frío. Mamá siempre era tibia y cariñosa; esto ya no es mamá.',
+      text: 'A pocos pasos, tus patitas tropiezan con un bulto suave tendido sobre el asfalto. Te acercas despacito y frotas tu cabeza contra su pelaje esperando su ronroneo… pero mamá no responde. La empujas con tu hocico una vez… y otra vez… esperando que despierte. Está tan quieta y tan fría bajo la lluvia, que no entiendes por qué hoy no te abraza ni te llama como siempre.',
       choices: [
-        { label: 'Apartarte despacio, sintiendo un vacío helado', next: 'S10' }
+        { label: 'Apartarte despacio, esperando que despierte pronto', next: 'S10' }
       ]
     },
     {
